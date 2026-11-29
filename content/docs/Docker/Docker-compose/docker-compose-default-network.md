@@ -1,6 +1,6 @@
 ---
-title: "docker-default-network"
-weight: 4
+title: "docker-compose-default-network"
+weight: 12
 ---
 # Default Network
 

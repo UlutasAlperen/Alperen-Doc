@@ -1,6 +1,6 @@
 ---
 title: "docker-compose-environment-variables"
-weight: 10
+weight: 9
 ---
 # Environment Variables
 

@@ -1,6 +1,6 @@
 ---
 title: "docker-compose-projects-lifecycle"
-weight: 7
+weight: 6
 ---
 # Project Lifecycle
 

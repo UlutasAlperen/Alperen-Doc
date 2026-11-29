@@ -1,6 +1,6 @@
 ---
 title: "docker-compose-rebuilding-services"
-weight: 11
+weight: 10
 ---
 # Rebuilding Services
 

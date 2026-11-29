@@ -1,6 +1,6 @@
 ---
 title: "docker-compose-logs"
-weight: 8
+weight: 7
 ---
 # Logs
 

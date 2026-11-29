@@ -1,6 +1,6 @@
 ---
 title: "docker-compose-building-images"
-weight: 9
+weight: 8
 ---
 # Building Images
 

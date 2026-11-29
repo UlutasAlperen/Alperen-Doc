@@ -44,26 +44,13 @@ bookCollapseSection: true
 
 ### [Docker Compose](docker-compose/)
 
-1. [docker-compose](docker-compose/docker-compose/) = Docker Compose giriş, `Dockerfile` vs `compose.yaml`
-2. [docker-compose-basic](docker-compose/docker-compose-basic/) = Tier-1 / Tier-2 `docker-compose.yml` parametreleri ve temel komutlar
-3. [docker-compose-services](docker-compose/docker-compose-services/) = `services` tanımı, `docker compose up` ve detached mode (`-d`)
-4. [docker-default-network](docker-compose/docker-default-network/) = Otomatik default bridge network ve Caddy load balancer
-5. [docker-compose-projects](docker-compose/docker-compose-projects/) = Project kavramı, kaynak isimlendirme, `docker compose ps` ve `ls`
-6. [docker-compose-managing](docker-compose/docker-compose-managing/) = `docker compose stop` vs `docker compose down`
-7. [docker-compose-projects-lifecycle](docker-compose/docker-compose-projects-lifecycle/) = Yaşam döngüsü özeti (`up`, `down`, `start`, `stop`)
-8. [docker-compose-logs](docker-compose/docker-compose-logs/) = `docker compose logs` (`-n`, `-t`, `-f`) ve `docker compose restart`
-9. [docker-compose-building-images](docker-compose/docker-compose-building-images/) = `build:` ile `Dockerfile` üzerinden imaj derleme
-10. [docker-compose-environment-variables](docker-compose/docker-compose-environment-variables/) = `environment:`, `Dockerfile` `ENV` ezme ve `env_file` (`.env`)
-11. [docker-compose-rebuilding-services](docker-compose/docker-compose-rebuilding-services/) = `docker compose up -d --build` ve `docker compose build`
-12. [docker-compose-volumes](docker-compose/docker-compose-volumes/) = Named volumes vs bind mounts, Ghost blog ile veri kalıcılığı
-13. [var-olan-volume-uzerine-docker-compose](docker-compose/var-olan-volume-uzerine-docker-compose/) = Var olan volume'ü `external: true` ile Compose'a bağlama
-14. [docker-compose-cleanup](docker-compose/docker-compose-cleanup/) = `docker compose down --volumes` ve `docker system/volume prune`
-15. [docker-compose-healthcheck-depends-on](docker-compose/docker-compose-healthcheck-depends-on/) = `healthcheck` ve `depends_on` (`service_healthy`, `service_completed_successfully`) ile başlangıç sırası
-16. [docker-compose-custom-networks](docker-compose/docker-compose-custom-networks/) = Frontend/backend ağ izolasyonu (`internal: true`) ve ortak reverse proxy ağı (`external: true`)
-17. [docker-compose-override-profiles](docker-compose/docker-compose-override-profiles/) = Çoklu ortam dosyaları (`-f`, `override`), `profiles` ve YAML anchors (`x-`)
-18. [docker-compose-watch](docker-compose/docker-compose-watch/) = `develop.watch` (`sync`, `sync+restart`, `rebuild`) ile canlı geliştirme akışı
-19. [docker-compose-operations-exec-run](docker-compose/docker-compose-operations-exec-run/) = `exec` vs `run --rm` farkı, kesintisiz `pull` güncelleme akışı, `stats`/`top`/`cp`
-20. [docker-compose-hardening-limits](docker-compose/docker-compose-hardening-limits/) = `127.0.0.1` port bind, `read_only`, `cap_drop`, `no-new-privileges`, `secrets`, CPU/RAM ve log limitleri
+Birden fazla konteyner, ağ ve volume'den oluşan uygulamaları tek bir `compose.yaml` dosyasından yönetmek, derlemek ve prod/homelab ortamında güvenli şekilde çalıştırmak için kullandığım notlar ve hazır şablonlar:
+
+- **Temeller & Başlangıç:** [docker-compose](docker-compose/docker-compose/), [docker-compose-basic (cheat-sheet)](docker-compose/docker-compose-basic/), [docker-compose-services](docker-compose/docker-compose-services/)
+- **Yaşam Döngüsü & Loglar:** [docker-compose-projects](docker-compose/docker-compose-projects/), [docker-compose-managing (`stop` vs `down`)](docker-compose/docker-compose-managing/), [docker-compose-projects-lifecycle](docker-compose/docker-compose-projects-lifecycle/), [docker-compose-logs](docker-compose/docker-compose-logs/)
+- **Build, Env & Canlı Geliştirme:** [docker-compose-building-images](docker-compose/docker-compose-building-images/), [docker-compose-environment-variables](docker-compose/docker-compose-environment-variables/), [docker-compose-rebuilding-services](docker-compose/docker-compose-rebuilding-services/), [docker-compose-watch](docker-compose/docker-compose-watch/)
+- **Ağ & Kalıcı Veri (Volumes):** [docker-compose-default-network](docker-compose/docker-compose-default-network/), [docker-compose-custom-networks](docker-compose/docker-compose-custom-networks/), [docker-compose-volumes](docker-compose/docker-compose-volumes/), [var-olan-volume-uzerine-docker-compose](docker-compose/var-olan-volume-uzerine-docker-compose/)
+- **Prod / Homelab, Güvenlik & Şablonlar:** [docker-compose-healthcheck-depends-on](docker-compose/docker-compose-healthcheck-depends-on/), [docker-compose-override-profiles](docker-compose/docker-compose-override-profiles/), [docker-compose-operations-exec-run](docker-compose/docker-compose-operations-exec-run/), [docker-compose-cleanup](docker-compose/docker-compose-cleanup/), [docker-compose-hardening-limits](docker-compose/docker-compose-hardening-limits/), [docker-compose-templates (Hazır Şablonlar)](docker-compose/docker-compose-templates/)
 
 ### Kurulum ve Operasyon
 

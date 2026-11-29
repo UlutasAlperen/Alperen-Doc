@@ -1,6 +1,6 @@
 ---
 title: "docker-compose-watch"
-weight: 18
+weight: 11
 ---
 ### docker compose watch ne isimize yariyor?
 

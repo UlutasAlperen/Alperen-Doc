@@ -1,6 +1,6 @@
 ---
 title: "docker-compose-volumes"
-weight: 12
+weight: 14
 ---
 ## Named Volumes
 

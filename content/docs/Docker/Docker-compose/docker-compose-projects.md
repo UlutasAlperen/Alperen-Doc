@@ -1,6 +1,6 @@
 ---
 title: "docker-compose-projects"
-weight: 5
+weight: 4
 ---
 # Compose Projects
 

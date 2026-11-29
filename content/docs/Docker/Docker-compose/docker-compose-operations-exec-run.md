@@ -1,6 +1,6 @@
 ---
 title: "docker-compose-operations-exec-run"
-weight: 19
+weight: 18
 ---
 ### gunluk operasyonda en cok kullandigimiz komutlar
 
