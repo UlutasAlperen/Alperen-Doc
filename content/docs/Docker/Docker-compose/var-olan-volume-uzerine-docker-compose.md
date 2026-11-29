@@ -1,6 +1,6 @@
 ---
 title: "var-olan-volume-uzerine-docker-compose"
-weight: 11
+weight: 13
 ---
 # İlk olarak ben örnek olarak vereceğim
 
