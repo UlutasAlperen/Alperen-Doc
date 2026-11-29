@@ -6,65 +6,74 @@ bookCollapseSection: true
 
 # Docker Compose
 
-[Docker Compose](https://docs.docker.com/compose/) birden fazla konteyner, ağ (network) ve kalıcı depolama biriminden (volume) oluşan uygulamaları tek bir `compose.yaml` (`docker-compose.yml`) dosyasında tanımlayıp tek komutla yönetmemizi sağlar. Tek tek uzun `docker run` komutları çalıştırmak yerine tüm mimariyi kod olarak saklarız.
+Birden fazla konteyner, network ve volume'ü tek bir `compose.yaml` dosyasından yönetmek için kullandığım notlar.
 
-> **Hızlı İpucu — Nereden Başlamalı?**
-> - **Sıfırdan öğreniyorsan:** Aşağıdaki grupları **1'den 5'e doğru** sırayla takip et; örnekler (`caddy-compose`, `goserver`, `ghost-compose`) birbiri üzerine inşa ediliyor.
-> - **Parametre veya komut hatırlamak istiyorsan:** Doğrudan [docker-compose-basic](docker-compose-basic/) sayfasına bak.
-> - **Yeni projeye kopyala-yapıştır şablon arıyorsan:** En alttaki [docker-compose-templates](docker-compose-templates/) sayfasına atla.
+## Docker Compose konular
 
----
+1. [docker-compose](docker-compose/)
+2. [docker-compose-basic](docker-compose-basic/)
+3. [docker-compose-services](docker-compose-services/)
+4. [docker-compose-projects](docker-compose-projects/)
+5. [docker-compose-managing](docker-compose-managing/)
+6. [docker-compose-projects-lifecycle](docker-compose-projects-lifecycle/)
+7. [docker-compose-logs](docker-compose-logs/)
+8. [docker-compose-building-images](docker-compose-building-images/)
+9. [docker-compose-environment-variables](docker-compose-environment-variables/)
+10. [docker-compose-rebuilding-services](docker-compose-rebuilding-services/)
+11. [docker-compose-watch](docker-compose-watch/)
+12. [docker-compose-default-network](docker-compose-default-network/)
+13. [docker-compose-custom-networks](docker-compose-custom-networks/)
+14. [docker-compose-volumes](docker-compose-volumes/)
+15. [var-olan-volume-uzerine-docker-compose](var-olan-volume-uzerine-docker-compose/)
+16. [docker-compose-healthcheck-depends-on](docker-compose-healthcheck-depends-on/)
+17. [docker-compose-override-profiles](docker-compose-override-profiles/)
+18. [docker-compose-operations-exec-run](docker-compose-operations-exec-run/)
+19. [docker-compose-cleanup](docker-compose-cleanup/)
+20. [docker-compose-hardening-limits](docker-compose-hardening-limits/)
+21. [docker-compose-templates](docker-compose-templates/)
 
-### 1. Temeller ve İlk Servisleri Ayağa Kaldırma
+### Temeller
 
-Tek tek `docker run` yazmak yerine birden fazla konteyneri tek bir YAML dosyasında toplamak, `compose.yaml` içindeki parametrelerin (`ports`, `volumes`, `restart`, `depends_on`...) ne işe yaradığını hızlıca görmek ve ilk servislerini arka planda (`-d`) başlatmak için bu kısımdan başla:
+İlk defa `compose.yaml` yazarken veya parametrelerin (`ports`, `restart`, `depends_on` vb.) yazılışını hızlıca hatırlamak gerektiğinde:
 
-1. [docker-compose](docker-compose/) = Docker Compose nedir, `Dockerfile` ile `compose.yaml` arasındaki fark
-2. [docker-compose-basic](docker-compose-basic/) = Tier-1 ve Tier-2 `docker-compose.yml` parametreleri ve temel komutlar (cheat-sheet)
-3. [docker-compose-services](docker-compose-services/) = `services` tanımı, `docker compose up` ve detached mode (`-d`)
+- [docker-compose](docker-compose/) = Compose mantığı, `Dockerfile` vs `compose.yaml`
+- [docker-compose-basic](docker-compose-basic/) = Tier-1 / Tier-2 parametreler ve temel komutlar
+- [docker-compose-services](docker-compose-services/) = `services` tanımı, `docker compose up -d`
 
----
+### Yaşam Döngüsü ve Loglar
 
-### 2. Proje Yaşam Döngüsü, Durum Kontrolü ve Loglar
+Çalışan projeyi kontrol etmek, verileri silmeden durdurmak (`stop` vs `down`) veya servis loglarına bakmak gerektiğinde:
 
-Ayağa kaldırdığın servislerin çalışıp çalışmadığını kontrol etmek, çalışan bir projeyi verileri veya ağları kaybetmeden durdurmak (`stop` vs `down` farkı) ve arka planda çalışan konteynerlerin loglarını canlı izlemek için bu konuları kullanıyoruz:
+- [docker-compose-projects](docker-compose-projects/) = Proje isimlendirme, `docker compose ps` ve `ls`
+- [docker-compose-managing](docker-compose-managing/) = `docker compose stop` vs `docker compose down` farkı
+- [docker-compose-projects-lifecycle](docker-compose-projects-lifecycle/) = `up`, `down`, `start`, `stop` özeti
+- [docker-compose-logs](docker-compose-logs/) = `docker compose logs -f -n -t` ve `restart`
 
-4. [docker-compose-projects](docker-compose-projects/) = Compose'un kaynakları proje adıyla gruplaması, `docker compose ps` ve `ls`
-5. [docker-compose-managing](docker-compose-managing/) = `docker compose stop` (durdur) ile `docker compose down` (kaldır) arasındaki fark
-6. [docker-compose-projects-lifecycle](docker-compose-projects-lifecycle/) = `up`, `down`, `start`, `stop` komutlarının imaj, ağ ve dosyalara etkisi
-7. [docker-compose-logs](docker-compose-logs/) = `docker compose logs` (`-n`, `-t`, `-f`) ile log takibi ve `docker compose restart`
+### Build, Env ve Watch
 
----
+Kendi `Dockerfile`'ını Compose ile build ederken, `.env` dosyasından değişken verirken veya kod değiştikçe otomatik yenilensin istediğinde:
 
-### 3. İmaj Derleme (Build), Ortam Değişkenleri ve Canlı Geliştirme
+- [docker-compose-building-images](docker-compose-building-images/) = `build:` ile `Dockerfile` derleme
+- [docker-compose-environment-variables](docker-compose-environment-variables/) = `environment:` ve `env_file` (`.env`)
+- [docker-compose-rebuilding-services](docker-compose-rebuilding-services/) = `docker compose up -d --build`
+- [docker-compose-watch](docker-compose-watch/) = `develop.watch` (`sync`, `rebuild`) ile hot-reload
 
-Hazır imaj (`nginx`, `postgres`) kullanmak yerine kendi yazdığın uygulamayı (`Dockerfile`) Compose içinden build etmek, şifre ve port ayarlarını `.env` dosyasından vermek ve kod değiştikçe imajın otomatik yenilenmesini (`watch`) sağlamak istediğinde buraya bak:
+### Ağ ve Volume
 
-8. [docker-compose-building-images](docker-compose-building-images/) = `build:` anahtarı ile `Dockerfile` üzerinden imaj derleme (`goserver` örneği)
-9. [docker-compose-environment-variables](docker-compose-environment-variables/) = `environment:` bloğu, `Dockerfile` `ENV` ezme ve `.env` (`env_file`) kullanımı
-10. [docker-compose-rebuilding-services](docker-compose-rebuilding-services/) = Kod değiştiğinde `docker compose up -d --build` ile servisleri yeniden derleme
-11. [docker-compose-watch](docker-compose-watch/) = `develop.watch` (`sync`, `sync+restart`, `rebuild`) ile canlı geliştirme (hot-reload)
+Veritabanı verilerini kalıcı tutmak, eski bir volume'ü bağlamak veya servisleri ayrı ağlara / ortak reverse proxy ağına ayırmak gerektiğinde:
 
----
+- [docker-compose-default-network](docker-compose-default-network/) = Default bridge ağ ve Caddy load balancer
+- [docker-compose-custom-networks](docker-compose-custom-networks/) = `internal: true` izolasyonu ve `external: true` ortak proxy ağı
+- [docker-compose-volumes](docker-compose-volumes/) = Named volumes vs bind mounts
+- [var-olan-volume-uzerine-docker-compose](var-olan-volume-uzerine-docker-compose/) = Var olan volume'ü `external: true` ile bağlama
 
-### 4. Ağ Topolojisi (Networks) ve Kalıcı Veri (Volumes)
+### Prod Operasyon, Hardening ve Şablonlar
 
-Konteynerleri silsen bile veritabanı kayıtlarının kaybolmamasını sağlamak, daha önce oluşturulmuş bir volume'ü yeni Compose dosyasına bağlamak ve servisleri birbirinden izole ağlarda veya ortak bir reverse proxy (Caddy/Traefik) ağında konuşturmak için:
+Sunucuda (VPS / homelab) servis sırasını ayarlamak, güncelleme/temizlik yapmak, güvenliği sıkılaştırmak veya hazır şablon kopyalamak gerektiğinde:
 
-12. [docker-compose-default-network](docker-compose-default-network/) = Otomatik oluşturulan default bridge network ve Caddy load balancer örneği
-13. [docker-compose-custom-networks](docker-compose-custom-networks/) = Frontend / Backend ağ izolasyonu (`internal: true`) ve ortak reverse proxy ağı (`external: true`)
-14. [docker-compose-volumes](docker-compose-volumes/) = Named volumes vs bind mounts farkı ve Ghost blog ile veri kalıcılığı
-15. [var-olan-volume-uzerine-docker-compose](var-olan-volume-uzerine-docker-compose/) = Var olan bir Docker volume'ünü `external: true` ile Compose projesine bağlama
-
----
-
-### 5. Prod / Homelab Operasyonları, Güvenlik (Hardening) ve Hazır Şablonlar
-
-Projeyi gerçek bir sunucuya (VPS veya homelab) taşırken; veritabanı hazır olmadan API'nin çökmesini engellemek, dev/prod ayarlarını ayırmak, kesintisiz güncelleme yapmak, konteynerleri güvenlik/RAM/log limitleriyle sıkılaştırmak ve hazır şablonları kullanmak için:
-
-16. [docker-compose-healthcheck-depends-on](docker-compose-healthcheck-depends-on/) = `healthcheck` (`pg_isready`) ve `depends_on` (`service_healthy`) ile doğru başlangıç sırası
-17. [docker-compose-override-profiles](docker-compose-override-profiles/) = Çoklu ortam dosyaları (`-f`, `override`), `profiles` ve YAML şablonları (`x-`)
-18. [docker-compose-operations-exec-run](docker-compose-operations-exec-run/) = `exec` vs `run --rm` farkı, kesintisiz `pull` güncelleme akışı ve `stats`/`top`/`cp`
-19. [docker-compose-cleanup](docker-compose-cleanup/) = `docker compose down --volumes` ve `docker system/volume prune` ile disk temizliği
-20. [docker-compose-hardening-limits](docker-compose-hardening-limits/) = `127.0.0.1` port bind (UFW tuzağı), `read_only`, `cap_drop`, `secrets` ve CPU/RAM/log limitleri
-21. [docker-compose-templates](docker-compose-templates/) = Günlük kullanımda kopyala-yapıştır hazır `compose.yaml` şablonları (API+Postgres+Redis, Caddy Proxy, Monitoring, CMS)
+- [docker-compose-healthcheck-depends-on](docker-compose-healthcheck-depends-on/) = `healthcheck` ve `depends_on` (`service_healthy`)
+- [docker-compose-override-profiles](docker-compose-override-profiles/) = `-f` override dosyaları, `profiles` ve `x-` YAML anchors
+- [docker-compose-operations-exec-run](docker-compose-operations-exec-run/) = `exec` vs `run --rm`, `pull` ile güncelleme, `stats`/`top`/`cp`
+- [docker-compose-cleanup](docker-compose-cleanup/) = `down --volumes` ve `system/volume prune`
+- [docker-compose-hardening-limits](docker-compose-hardening-limits/) = `127.0.0.1` port bind, `read_only`, `cap_drop`, `secrets`, CPU/RAM/log limitleri
+- [docker-compose-templates](docker-compose-templates/) = Kopyala-yapıştır hazır `compose.yaml` şablonları
