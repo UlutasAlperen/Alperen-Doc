@@ -4,6 +4,11 @@ on:
   push:
     branches:
       - main
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-hugo
+  cancel-in-progress: true
 
 jobs:
   deploy:
@@ -15,11 +20,12 @@ jobs:
         with:
           submodules: recursive # Hugo temaları (hugo-book) submodule icin gerekli
           fetch-depth: 0
+
       # 2. Hugo Kurulumu
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: "latest"
+          hugo-version: "0.169.0"
           extended: true # hugo-book veya temalar sass/scss kullanıyorum o yuzden true
 
       # 3. Hugo Build
