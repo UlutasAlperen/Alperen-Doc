@@ -8,4 +8,4 @@ unsafe = true
 
 [params]
 # Temayı kalıcı olarak koyu yapmak için:
-BookTheme = "dark"
+BookTheme = "ayu-dark"
