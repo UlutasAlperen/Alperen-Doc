@@ -1,11 +1,24 @@
 baseURL = 'https://blog.ulutasalperen.com/'
 title = 'Alperen Doc'
 theme = 'hugo-book'
+enableRobotsTXT = true
+enableGitInfo = true
 
 # Required for mermaid and katex shortcodes
 [markup.goldmark.renderer]
 unsafe = true
 
+[sitemap]
+changefreq = 'weekly'
+priority = 0.5
+filename = 'sitemap.xml'
+
 [params]
 # Temayı kalıcı olarak koyu yapmak için:
 BookTheme = "ayu-dark"
+description = "DevOps, Linux, Kubernetes, AWS, Docker ve CI/CD konularında teknik dokümantasyon ve uygulama notları."
+images = ["images/aws/aws-full-diagram.png"]
+
+[params.author]
+name = "Alperen Ulutaş"
+email = "ulutas.alperen@outlook.com"
