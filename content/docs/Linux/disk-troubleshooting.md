@@ -1,5 +1,5 @@
 ---
-title: "disk-troubleshooting"
+title: "Disk Troubleshooting"
 weight: 160
 ---
 **Scope:** Diagnosing and resolving full-filesystem and inode exhaustion on Debian-based and RHEL-based distributions  

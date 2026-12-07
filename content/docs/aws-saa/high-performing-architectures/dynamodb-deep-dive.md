@@ -1,5 +1,5 @@
 ---
-title: "dynamodb-deep-dive"
+title: "DynamoDB Deep Dive"
 weight: 40
 ---
 

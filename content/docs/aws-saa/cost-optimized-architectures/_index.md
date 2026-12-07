@@ -1,5 +1,5 @@
 ---
-title: "cost-optimized-architectures"
+title: "Cost Optimized Architectures"
 weight: 40
 bookCollapseSection: true
 ---

@@ -1,5 +1,5 @@
 ---
-title: "monitoring"
+title: "Monitoring"
 weight: 50
 bookCollapseSection: true
 ---

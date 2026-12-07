@@ -1,5 +1,5 @@
 ---
-title: "application-load-balancer"
+title: "Application Load Balancer"
 weight: 90
 ---
 

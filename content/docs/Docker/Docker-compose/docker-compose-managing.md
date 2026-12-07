@@ -1,5 +1,5 @@
 ---
-title: "docker-compose-managing"
+title: "Docker Compose Managing"
 weight: 5
 ---
 # Stop vs. Down

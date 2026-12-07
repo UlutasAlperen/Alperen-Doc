@@ -1,5 +1,5 @@
 ---
-title: "devops-control-plane"
+title: "DevOps Control Plane"
 weight: 15
 ---
 # Who Owns the Control Plane

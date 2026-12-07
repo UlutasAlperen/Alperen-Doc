@@ -1,5 +1,5 @@
 ---
-title: "docker-compose-hardening-limits"
+title: "Docker Compose Hardening Limits"
 weight: 20
 ---
 ### compose dosyalarini prod ortaminda nasil guvenli hale getiriyoruz?

@@ -1,5 +1,5 @@
 ---
-title: "eks-ha-cluster"
+title: "EKS HA Cluster"
 weight: 70
 ---
 

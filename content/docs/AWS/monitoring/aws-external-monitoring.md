@@ -1,5 +1,5 @@
 ---
-title: "aws-external-monitoring"
+title: "AWS External Monitoring"
 weight: 10
 ---
 

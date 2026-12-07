@@ -1,5 +1,5 @@
 ---
-title: "docker-distroless-container-images"
+title: "Docker Distroless Container Images"
 weight: 14
 ---
 ### Distroless Container Image'leri: İçlerinde Ne Var, Neden Kullanılır?

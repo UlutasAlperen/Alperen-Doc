@@ -1,5 +1,5 @@
 ---
-title: "secure-architectures"
+title: "Secure Architectures"
 weight: 10
 bookCollapseSection: true
 ---

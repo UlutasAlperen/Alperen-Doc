@@ -1,5 +1,5 @@
 ---
-title: "aws-verifying-dns"
+title: "AWS Verifying DNS"
 weight: 40
 ---
 

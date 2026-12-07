@@ -1,5 +1,5 @@
 ---
-title: "file-permissions"
+title: "File Permissions"
 weight: 30
 ---
 **Scope:** Distro-independent; applies to ext4, XFS, and other standard Linux filesystems  

@@ -1,5 +1,5 @@
 ---
-title: "eks-node-affinity-taints"
+title: "EKS Node Affinity Taints"
 weight: 60
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "postgresql-statefulset-replication"
+title: "PostgreSQL StatefulSet Replication"
 weight: 21
 ---
 # PostgreSQL Streaming Replication (The Manual Way)

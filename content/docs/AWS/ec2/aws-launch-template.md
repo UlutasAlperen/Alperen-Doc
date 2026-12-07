@@ -1,5 +1,5 @@
 ---
-title: "aws-launch-template"
+title: "AWS Launch Template"
 weight: 90
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "github-workflow"
+title: "GitHub Workflow"
 weight: 3
 ---
 001 - [continuous_integration](../continuous_integration/)

@@ -1,5 +1,5 @@
 ---
-title: "taints-affinity-quotas"
+title: "Taints Affinity Quotas"
 weight: 10
 ---
 # Taints and Tolerations

@@ -1,5 +1,5 @@
 ---
-title: "aws-ssm-parameter-store"
+title: "AWS SSM Parameter Store"
 weight: 80
 ---
 

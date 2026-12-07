@@ -1,5 +1,5 @@
 ---
-title: "basic-git-knowledge"
+title: "Basic Git Knowledge"
 weight: 2
 ---
 # Simplified Git Commands Guide

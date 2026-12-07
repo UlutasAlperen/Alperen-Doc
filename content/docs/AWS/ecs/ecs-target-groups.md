@@ -1,5 +1,5 @@
 ---
-title: "ecs-target-groups"
+title: "ECS Target Groups"
 weight: 100
 ---
 

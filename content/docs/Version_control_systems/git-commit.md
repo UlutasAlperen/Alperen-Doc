@@ -1,5 +1,5 @@
 ---
-title: "git-commit"
+title: "Git Commit"
 weight: 12
 ---
 # Commit

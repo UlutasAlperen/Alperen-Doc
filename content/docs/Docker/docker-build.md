@@ -1,5 +1,5 @@
 ---
-title: "docker-build"
+title: "Docker Build"
 weight: 5
 ---
 # Dockerfiles

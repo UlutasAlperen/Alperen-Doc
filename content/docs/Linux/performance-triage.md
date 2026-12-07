@@ -1,5 +1,5 @@
 ---
-title: "performance-triage"
+title: "Performance Triage"
 weight: 210
 ---
 **Scope:** Distro-independent performance triage on Linux servers  

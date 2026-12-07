@@ -1,5 +1,5 @@
 ---
-title: "create-iam-user"
+title: "Create IAM User"
 weight: 30
 ---
 

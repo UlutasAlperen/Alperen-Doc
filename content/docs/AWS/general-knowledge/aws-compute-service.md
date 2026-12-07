@@ -1,5 +1,5 @@
 ---
-title: "aws-compute-service"
+title: "AWS Compute Service"
 weight: 40
 aliases:
   - /docs/aws/general-knowledge/AWS-Compute-service/

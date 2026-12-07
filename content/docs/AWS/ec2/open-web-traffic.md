@@ -1,5 +1,5 @@
 ---
-title: "open-web-traffic"
+title: "Open Web Traffic"
 weight: 70
 ---
 

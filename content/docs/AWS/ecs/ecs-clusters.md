@@ -1,5 +1,5 @@
 ---
-title: "ecs-clusters"
+title: "ECS Clusters"
 weight: 50
 ---
 

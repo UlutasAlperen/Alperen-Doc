@@ -1,5 +1,5 @@
 ---
-title: "selinux-apparmor"
+title: "SELinux AppArmor"
 weight: 180
 ---
 **Scope:** Mandatory access control on RHEL-based and Debian-based Linux distributions  

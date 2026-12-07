@@ -1,5 +1,5 @@
 ---
-title: "elastic-ips"
+title: "Elastic IPs"
 weight: 30
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "security-hardening"
+title: "Security Hardening"
 weight: 190
 ---
 **Scope:** Debian-based and RHEL-based Linux server hardening  

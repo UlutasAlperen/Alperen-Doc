@@ -1,5 +1,5 @@
 ---
-title: "security-context"
+title: "Security Context"
 weight: 5
 ---
 # Security Context

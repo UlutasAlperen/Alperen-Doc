@@ -1,5 +1,5 @@
 ---
-title: "use-ssm-from-ec2"
+title: "Use SSM from EC2"
 weight: 100
 ---
 

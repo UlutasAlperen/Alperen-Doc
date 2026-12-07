@@ -1,5 +1,5 @@
 ---
-title: "route-53-hosted-zones"
+title: "Route 53 Hosted Zones"
 weight: 10
 ---
 

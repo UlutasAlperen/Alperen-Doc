@@ -1,5 +1,5 @@
 ---
-title: "kubernetes-probes"
+title: "Kubernetes Probes"
 weight: 4
 ---
 # Probes

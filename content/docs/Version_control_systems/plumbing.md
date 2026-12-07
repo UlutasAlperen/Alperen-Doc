@@ -1,5 +1,5 @@
 ---
-title: "plumbing"
+title: "Plumbing"
 weight: 25
 ---
 # The Plumbing

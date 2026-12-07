@@ -1,5 +1,5 @@
 ---
-title: "dns"
+title: "DNS"
 weight: 70
 bookCollapseSection: true
 ---

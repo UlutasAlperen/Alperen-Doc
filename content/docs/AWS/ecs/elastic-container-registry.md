@@ -1,5 +1,5 @@
 ---
-title: "elastic-container-registry"
+title: "Elastic Container Registry"
 weight: 30
 ---
 

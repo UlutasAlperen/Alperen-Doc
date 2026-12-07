@@ -1,5 +1,5 @@
 ---
-title: "cloudfront-distributions"
+title: "CloudFront Distributions"
 weight: 20
 ---
 

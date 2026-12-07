@@ -1,5 +1,5 @@
 ---
-title: "kubernetes-rbac"
+title: "Kubernetes RBAC"
 weight: 8
 ---
 # RBAC

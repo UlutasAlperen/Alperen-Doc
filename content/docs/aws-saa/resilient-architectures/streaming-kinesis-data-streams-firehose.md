@@ -1,5 +1,5 @@
 ---
-title: "streaming-kinesis-data-streams-firehose"
+title: "Streaming Kinesis Data Streams Firehose"
 weight: 55
 ---
 

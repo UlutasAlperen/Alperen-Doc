@@ -1,5 +1,5 @@
 ---
-title: "dns"
+title: "DNS"
 weight: 100
 ---
 **Scope:** Debian-based and RHEL-based Linux distributions  

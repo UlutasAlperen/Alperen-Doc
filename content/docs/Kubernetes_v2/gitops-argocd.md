@@ -1,5 +1,5 @@
 ---
-title: "gitops-argocd"
+title: "GitOps ArgoCD"
 weight: 8
 ---
 # GitOps

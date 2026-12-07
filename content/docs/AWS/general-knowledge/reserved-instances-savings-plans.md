@@ -1,5 +1,5 @@
 ---
-title: "reserved-instances-savings-plans"
+title: "Reserved Instances Savings Plans"
 weight: 10
 ---
 

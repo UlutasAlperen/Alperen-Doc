@@ -1,5 +1,5 @@
 ---
-title: "ha-vs-fault-tolerance"
+title: "HA vs Fault Tolerance"
 weight: 10
 ---
 

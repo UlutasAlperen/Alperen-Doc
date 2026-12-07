@@ -1,5 +1,5 @@
 ---
-title: "docker-compose-healthcheck-depends-on"
+title: "Docker Compose Healthcheck Depends on"
 weight: 16
 ---
 ### depends_on ve healthcheck neden beraber kullaniliyor?

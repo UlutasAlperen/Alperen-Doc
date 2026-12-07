@@ -1,5 +1,5 @@
 ---
-title: "vpa-cluster-autoscaler"
+title: "VPA Cluster Autoscaler"
 weight: 9
 ---
 # The Three Autoscalers

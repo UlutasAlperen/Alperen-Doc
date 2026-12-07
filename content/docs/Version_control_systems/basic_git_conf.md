@@ -1,5 +1,5 @@
 ---
-title: "basic-git-conf"
+title: "Basic Git Conf"
 weight: 1
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "kubernetes-gateway-minikube"
+title: "Kubernetes Gateway Minikube"
 weight: 12
 ---
 # Gateway

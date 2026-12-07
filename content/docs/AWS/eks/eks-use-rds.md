@@ -1,5 +1,5 @@
 ---
-title: "eks-use-rds"
+title: "EKS Use RDS"
 weight: 50
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "eks-vs-kubeadm"
+title: "EKS vs Kubeadm"
 weight: 20
 ---
 

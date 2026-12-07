@@ -1,5 +1,5 @@
 ---
-title: "regions-and-availability-zones"
+title: "Regions and Availability Zones"
 weight: 10
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "docker-compose"
+title: "Docker Compose"
 weight: 1
 ---
 # Docker Compose

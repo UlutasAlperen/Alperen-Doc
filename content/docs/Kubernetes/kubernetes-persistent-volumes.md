@@ -1,5 +1,5 @@
 ---
-title: "kubernetes-persistent-volumes"
+title: "Kubernetes Persistent Volumes"
 weight: 18
 ---
 ## Persistent Volumes (PV)

@@ -1,5 +1,5 @@
 ---
-title: "why-ecs"
+title: "Why ECS"
 weight: 20
 ---
 

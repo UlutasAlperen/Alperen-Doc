@@ -1,5 +1,5 @@
 ---
-title: "docker-publish"
+title: "Docker Publish"
 weight: 12
 ---
 # Publishing to Docker Hub

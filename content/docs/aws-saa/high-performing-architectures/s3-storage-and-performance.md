@@ -1,5 +1,5 @@
 ---
-title: "s3-storage-and-performance"
+title: "S3 Storage and Performance"
 weight: 10
 ---
 

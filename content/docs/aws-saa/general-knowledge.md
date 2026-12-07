@@ -1,5 +1,5 @@
 ---
-title: "general-knowledge"
+title: "General Knowledge"
 weight: 100
 ---
 # AWS SAA-C03 - General Knowledge: Tek Satırlık Özet ve Sınav Rehberi

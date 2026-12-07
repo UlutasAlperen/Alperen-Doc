@@ -1,5 +1,5 @@
 ---
-title: "kubernetes-ingress"
+title: "Kubernetes Ingress"
 weight: 11
 ---
 # Ingress

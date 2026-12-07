@@ -1,5 +1,5 @@
 ---
-title: "identity-and-access-management"
+title: "Identity and Access Management"
 weight: 20
 ---
 

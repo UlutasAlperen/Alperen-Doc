@@ -1,5 +1,5 @@
 ---
-title: "elb-and-auto-scaling-resilience"
+title: "ELB and Auto Scaling Resilience"
 weight: 30
 ---
 

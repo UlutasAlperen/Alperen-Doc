@@ -1,5 +1,5 @@
 ---
-title: "aws-subnetting"
+title: "AWS Subnetting"
 weight: 30
 ---
 

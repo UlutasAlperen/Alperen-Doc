@@ -1,5 +1,5 @@
 ---
-title: "security-services-waf-guardduty-inspector"
+title: "Security Services WAF GuardDuty Inspector"
 weight: 70
 ---
 

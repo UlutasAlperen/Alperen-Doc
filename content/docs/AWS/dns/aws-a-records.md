@@ -1,5 +1,5 @@
 ---
-title: "aws-a-records"
+title: "AWS A Records"
 weight: 20
 ---
 

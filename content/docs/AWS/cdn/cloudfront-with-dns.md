@@ -1,5 +1,5 @@
 ---
-title: "cloudfront-with-dns"
+title: "CloudFront with DNS"
 weight: 60
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "git-push"
+title: "Git Push"
 weight: 13
 ---
 # Git Push

@@ -1,5 +1,5 @@
 ---
-title: "kustomize"
+title: "Kustomize"
 weight: 2
 ---
 # Kustomize

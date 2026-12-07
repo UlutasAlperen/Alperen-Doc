@@ -1,5 +1,5 @@
 ---
-title: "kubernetes-nodes-basic"
+title: "Kubernetes Nodes Basic"
 weight: 21
 ---
 # Nodes

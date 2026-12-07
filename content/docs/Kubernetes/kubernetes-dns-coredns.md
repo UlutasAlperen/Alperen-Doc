@@ -1,5 +1,5 @@
 ---
-title: "kubernetes-dns-coredns"
+title: "Kubernetes DNS CoreDNS"
 weight: 14
 ---
 # Cluster DNS

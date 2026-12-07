@@ -1,5 +1,5 @@
 ---
-title: "cloudfront-invalidation"
+title: "CloudFront Invalidation"
 weight: 30
 ---
 

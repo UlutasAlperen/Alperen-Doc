@@ -1,5 +1,5 @@
 ---
-title: "process-management"
+title: "Process Management"
 weight: 70
 ---
 **Scope:** Debian-based and RHEL-based Linux distributions  

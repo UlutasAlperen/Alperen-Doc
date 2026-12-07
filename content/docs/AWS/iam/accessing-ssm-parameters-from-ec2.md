@@ -1,5 +1,5 @@
 ---
-title: "accessing-ssm-parameters-from-ec2"
+title: "Accessing SSM Parameters from EC2"
 weight: 90
 ---
 

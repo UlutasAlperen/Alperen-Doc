@@ -1,5 +1,5 @@
 ---
-title: "practice-exam"
+title: "Practice Exam"
 weight: 110
 ---
 

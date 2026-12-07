@@ -1,5 +1,5 @@
 ---
-title: "dns-ttl-and-caching"
+title: "DNS TTL and Caching"
 weight: 30
 ---
 

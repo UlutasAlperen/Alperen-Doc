@@ -1,5 +1,5 @@
 ---
-title: "private-subnets"
+title: "Private Subnets"
 weight: 60
 ---
 

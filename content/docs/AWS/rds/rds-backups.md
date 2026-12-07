@@ -1,5 +1,5 @@
 ---
-title: "rds-backups"
+title: "RDS Backups"
 weight: 50
 ---
 

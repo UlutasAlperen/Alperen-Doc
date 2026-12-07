@@ -1,5 +1,5 @@
 ---
-title: "kubernetes-deployments-minikube"
+title: "Kubernetes Deployments Minikube"
 weight: 3
 ---
 # Deployments

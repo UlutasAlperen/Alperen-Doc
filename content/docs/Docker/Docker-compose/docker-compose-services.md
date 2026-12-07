@@ -1,5 +1,5 @@
 ---
-title: "docker-compose-services"
+title: "Docker Compose Services"
 weight: 3
 ---
 # Services

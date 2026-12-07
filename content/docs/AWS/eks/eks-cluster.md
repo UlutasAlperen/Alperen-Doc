@@ -1,5 +1,5 @@
 ---
-title: "eks-cluster"
+title: "EKS Cluster"
 weight: 10
 ---
 

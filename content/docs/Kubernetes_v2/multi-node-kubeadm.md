@@ -1,5 +1,5 @@
 ---
-title: "multi-node-kubeadm"
+title: "Multi-Node Kubeadm"
 weight: 12
 ---
 # Multi-Node: From Minikube to a Real Cluster

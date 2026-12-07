@@ -1,5 +1,5 @@
 ---
-title: "s3"
+title: "S3"
 weight: 60
 bookCollapseSection: true
 ---

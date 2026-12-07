@@ -1,5 +1,5 @@
 ---
-title: "docker-network"
+title: "Docker Network"
 weight: 7
 ---
 # Docker-Network

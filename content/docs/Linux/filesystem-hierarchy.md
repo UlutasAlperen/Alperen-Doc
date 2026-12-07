@@ -1,5 +1,5 @@
 ---
-title: "filesystem-hierarchy"
+title: "Filesystem Hierarchy"
 weight: 130
 ---
 **Scope:** Standard Linux filesystem hierarchy on Debian-based and RHEL-based distributions  

@@ -1,5 +1,5 @@
 ---
-title: "kubernetes-storage"
+title: "Kubernetes Storage"
 weight: 17
 ---
 # Storage in Kubernetes

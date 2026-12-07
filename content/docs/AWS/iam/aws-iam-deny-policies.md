@@ -1,5 +1,5 @@
 ---
-title: "aws-iam-deny-policies"
+title: "AWS IAM Deny Policies"
 weight: 70
 ---
 

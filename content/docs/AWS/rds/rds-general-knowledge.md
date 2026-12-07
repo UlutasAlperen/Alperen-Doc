@@ -1,5 +1,5 @@
 ---
-title: "rds-general-knowledge"
+title: "RDS General Knowledge"
 weight: 70
 ---
 

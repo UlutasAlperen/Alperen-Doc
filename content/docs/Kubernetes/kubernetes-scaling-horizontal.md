@@ -1,5 +1,5 @@
 ---
-title: "kubernetes-scaling-horizontal"
+title: "Kubernetes Scaling Horizontal"
 weight: 16
 ---
 # Horizontal Pod Autoscaling (HPA)

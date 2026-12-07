@@ -1,5 +1,5 @@
 ---
-title: "docker-compose-rebuilding-services"
+title: "Docker Compose Rebuilding Services"
 weight: 10
 ---
 # Rebuilding Services

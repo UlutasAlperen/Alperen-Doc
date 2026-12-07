@@ -1,5 +1,5 @@
 ---
-title: "ssh"
+title: "SSH"
 weight: 50
 ---
 **Scope:** Debian-based and RHEL-based Linux distributions  

@@ -1,5 +1,5 @@
 ---
-title: "kubeadm-upgrade-etcd"
+title: "Kubeadm Upgrade etcd"
 weight: 13
 ---
 # Cluster Upgrades

@@ -1,5 +1,5 @@
 ---
-title: "docker-kurulum-hardening-rocky"
+title: "Docker Kurulum Hardening Rocky"
 weight: 13
 ---
 ### Rocky Linux İçin Güvenli Docker ve Docker Compose Kurulum Dokümantasyonu

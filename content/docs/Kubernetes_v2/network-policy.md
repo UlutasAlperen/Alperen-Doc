@@ -1,5 +1,5 @@
 ---
-title: "network-policy"
+title: "Network Policy"
 weight: 4
 ---
 # NetworkPolicy

@@ -1,5 +1,5 @@
 ---
-title: "postgresql-longhorn-read-replicas"
+title: "PostgreSQL Longhorn Read Replicas"
 weight: 22
 ---
 # PostgreSQL Read Replicas with CloudNativePG

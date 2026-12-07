@@ -1,5 +1,5 @@
 ---
-title: "iam-groups"
+title: "IAM Groups"
 weight: 50
 ---
 

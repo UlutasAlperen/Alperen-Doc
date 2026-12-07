@@ -1,5 +1,5 @@
 ---
-title: "eks-deploy-app"
+title: "EKS Deploy App"
 weight: 30
 ---
 

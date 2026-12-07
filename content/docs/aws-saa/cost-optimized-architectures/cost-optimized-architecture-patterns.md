@@ -1,5 +1,5 @@
 ---
-title: "cost-optimized-architecture-patterns"
+title: "Cost Optimized Architecture Patterns"
 weight: 40
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "log-management"
+title: "Log Management"
 weight: 170
 ---
 **Scope:** Log sources, locations, querying, and rotation on Debian-based and RHEL-based distributions  

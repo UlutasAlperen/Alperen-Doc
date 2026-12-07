@@ -1,5 +1,5 @@
 ---
-title: "aws-connect-app-to-database"
+title: "AWS Connect App to Database"
 weight: 40
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "s3-security-and-access-points"
+title: "S3 Security and Access Points"
 weight: 50
 ---
 

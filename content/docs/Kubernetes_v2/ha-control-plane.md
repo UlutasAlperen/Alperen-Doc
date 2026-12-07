@@ -1,5 +1,5 @@
 ---
-title: "ha-control-plane"
+title: "HA Control Plane"
 weight: 14
 ---
 # High Availability

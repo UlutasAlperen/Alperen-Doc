@@ -1,5 +1,5 @@
 ---
-title: "kubernetes-pods-minikube"
+title: "Kubernetes Pods Minikube"
 weight: 2
 ---
 # Pods

@@ -1,5 +1,5 @@
 ---
-title: "kubernetes-scaling-vertical"
+title: "Kubernetes Scaling Vertical"
 weight: 15
 ---
 # Top

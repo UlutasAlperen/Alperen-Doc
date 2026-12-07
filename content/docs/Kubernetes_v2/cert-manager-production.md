@@ -1,5 +1,5 @@
 ---
-title: "cert-manager-production"
+title: "Cert Manager Production"
 weight: 17
 ---
 # cert-manager in Production

@@ -1,5 +1,5 @@
 ---
-title: "eks-spot-instances"
+title: "EKS Spot Instances"
 weight: 80
 ---
 

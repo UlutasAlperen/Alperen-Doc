@@ -1,5 +1,5 @@
 ---
-title: "git-rebase"
+title: "Git Rebase"
 weight: 18
 ---
 # Rebase

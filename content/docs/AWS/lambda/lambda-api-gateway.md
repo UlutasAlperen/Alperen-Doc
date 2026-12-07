@@ -1,5 +1,5 @@
 ---
-title: "lambda-api-gateway"
+title: "Lambda API Gateway"
 weight: 40
 ---
 

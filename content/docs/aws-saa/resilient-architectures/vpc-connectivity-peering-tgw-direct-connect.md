@@ -1,5 +1,5 @@
 ---
-title: "vpc-connectivity-peering-tgw-direct-connect"
+title: "VPC Connectivity Peering TGW Direct Connect"
 weight: 80
 ---
 

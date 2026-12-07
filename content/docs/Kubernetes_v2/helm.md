@@ -1,5 +1,5 @@
 ---
-title: "helm"
+title: "Helm"
 weight: 1
 ---
 # Helm

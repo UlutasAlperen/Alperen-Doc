@@ -1,5 +1,5 @@
 ---
-title: "create-a-postgresql-database-in-aws"
+title: "Create a PostgreSQL Database in AWS"
 weight: 20
 ---
 

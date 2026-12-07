@@ -1,5 +1,5 @@
 ---
-title: "kubernetes-jobs-cronjobs"
+title: "Kubernetes Jobs CronJobs"
 weight: 9
 ---
 # Jobs

@@ -1,5 +1,5 @@
 ---
-title: "cloud-watch-alarms"
+title: "CloudWatch Alarms"
 weight: 30
 ---
 

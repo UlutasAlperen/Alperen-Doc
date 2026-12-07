@@ -1,5 +1,5 @@
 ---
-title: "docker-logs"
+title: "Docker Logs"
 weight: 9
 ---
 # Docker Logs

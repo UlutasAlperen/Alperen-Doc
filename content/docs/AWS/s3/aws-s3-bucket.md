@@ -1,5 +1,5 @@
 ---
-title: "aws-s3-bucket"
+title: "AWS S3 Bucket"
 weight: 20
 ---
 

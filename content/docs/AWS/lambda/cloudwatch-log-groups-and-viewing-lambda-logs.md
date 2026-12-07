@@ -1,5 +1,5 @@
 ---
-title: "cloudwatch-log-groups-and-viewing-lambda-logs"
+title: "CloudWatch Log Groups and Viewing Lambda Logs"
 weight: 50
 ---
 

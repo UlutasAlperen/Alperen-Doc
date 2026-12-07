@@ -1,5 +1,5 @@
 ---
-title: "group-management"
+title: "Group Management"
 weight: 20
 ---
 **Scope:** Debian-based and RHEL-based Linux distributions  

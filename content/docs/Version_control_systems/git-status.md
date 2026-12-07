@@ -1,5 +1,5 @@
 ---
-title: "git-status"
+title: "Git Status"
 weight: 10
 ---
 # Status

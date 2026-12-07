@@ -1,5 +1,5 @@
 ---
-title: "docker-compose-cleanup"
+title: "Docker Compose Cleanup"
 weight: 19
 ---
 # Cleanup

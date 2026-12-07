@@ -1,5 +1,5 @@
 ---
-title: "deploy-lambda"
+title: "Deploy Lambda"
 weight: 20
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "decoupling-with-sqs-sns"
+title: "Decoupling with SQS SNS"
 weight: 40
 ---
 

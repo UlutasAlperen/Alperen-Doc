@@ -1,5 +1,5 @@
 ---
-title: "git-pull"
+title: "Git Pull"
 weight: 15
 ---
 # Pull

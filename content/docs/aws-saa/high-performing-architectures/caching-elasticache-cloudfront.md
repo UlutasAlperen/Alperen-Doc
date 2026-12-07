@@ -1,5 +1,5 @@
 ---
-title: "caching-elasticache-cloudfront"
+title: "Caching ElastiCache CloudFront"
 weight: 20
 ---
 

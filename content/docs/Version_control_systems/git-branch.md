@@ -1,5 +1,5 @@
 ---
-title: "git-branch"
+title: "Git Branch"
 weight: 14
 ---
 # What Is a Branch?

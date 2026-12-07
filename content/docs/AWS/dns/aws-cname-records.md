@@ -1,5 +1,5 @@
 ---
-title: "aws-cname-records"
+title: "AWS CNAME Records"
 weight: 50
 ---
 

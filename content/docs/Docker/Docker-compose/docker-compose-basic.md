@@ -1,5 +1,5 @@
 ---
-title: "docker-compose-basic"
+title: "Docker Compose Basic"
 weight: 2
 ---
 docker compose ne isimize yariyor dersek, birden fazla konteyneri tek bir yaml dosyasindan yonetmemize yariyor, tek tek docker run ile ugrasmiyoruz ve ayni zamanda restart sayesinde sistem acilinca uygulamayi otomatik ayakta tutabiliyoruz

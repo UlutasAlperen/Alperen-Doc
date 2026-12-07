@@ -1,5 +1,5 @@
 ---
-title: "auto-scaling-groups"
+title: "Auto Scaling Groups"
 weight: 30
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "ec2"
+title: "EC2"
 weight: 20
 bookCollapseSection: true
 ---

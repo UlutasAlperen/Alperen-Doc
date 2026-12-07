@@ -1,5 +1,5 @@
 ---
-title: "testing-lambda-function"
+title: "Testing Lambda Function"
 weight: 30
 ---
 

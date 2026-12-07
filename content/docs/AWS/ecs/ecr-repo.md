@@ -1,5 +1,5 @@
 ---
-title: "ecr-repo"
+title: "ECR Repo"
 weight: 40
 ---
 

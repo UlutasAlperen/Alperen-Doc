@@ -1,5 +1,5 @@
 ---
-title: "kubernetes-namespaces"
+title: "Kubernetes Namespaces"
 weight: 13
 ---
 # Namespaces

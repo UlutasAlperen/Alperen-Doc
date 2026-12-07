@@ -1,5 +1,5 @@
 ---
-title: "ecs-security-groups"
+title: "ECS Security Groups"
 weight: 80
 ---
 

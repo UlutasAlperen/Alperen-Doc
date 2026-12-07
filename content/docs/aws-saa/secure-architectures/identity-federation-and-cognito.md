@@ -1,5 +1,5 @@
 ---
-title: "identity-federation-and-cognito"
+title: "Identity Federation and Cognito"
 weight: 20
 ---
 

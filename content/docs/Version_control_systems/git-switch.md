@@ -1,5 +1,5 @@
 ---
-title: "git-switch"
+title: "Git Switch"
 weight: 22
 ---
 # New Branch

@@ -1,5 +1,5 @@
 ---
-title: "resilient-architectures"
+title: "Resilient Architectures"
 weight: 20
 bookCollapseSection: true
 ---

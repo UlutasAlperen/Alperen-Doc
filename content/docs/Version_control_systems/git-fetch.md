@@ -1,5 +1,5 @@
 ---
-title: "git-fetch"
+title: "Git Fetch"
 weight: 21
 ---
 # Fetch

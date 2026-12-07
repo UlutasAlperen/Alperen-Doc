@@ -1,5 +1,5 @@
 ---
-title: "cron-timers"
+title: "Cron Timers"
 weight: 80
 ---
 **Scope:** Debian-based and RHEL-based Linux distributions  

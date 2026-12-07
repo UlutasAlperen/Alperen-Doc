@@ -1,5 +1,5 @@
 ---
-title: "docker-volumes"
+title: "Docker Volumes"
 weight: 4
 ---
 # Volumes

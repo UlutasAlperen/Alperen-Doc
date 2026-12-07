@@ -1,5 +1,5 @@
 ---
-title: "git-remote"
+title: "Git Remote"
 weight: 20
 ---
 # Git Remote

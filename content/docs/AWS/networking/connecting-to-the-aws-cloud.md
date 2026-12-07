@@ -1,5 +1,5 @@
 ---
-title: "connecting-to-the-aws-cloud"
+title: "Connecting to the AWS Cloud"
 weight: 70
 aliases:
   - /docs/aws/networking/Connecting-to-the-AWS-Cloud/

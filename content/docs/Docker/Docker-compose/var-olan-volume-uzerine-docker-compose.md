@@ -1,5 +1,5 @@
 ---
-title: "var-olan-volume-uzerine-docker-compose"
+title: "Var Olan Volume Uzerine Docker Compose"
 weight: 15
 ---
 # İlk olarak ben örnek olarak vereceğim

@@ -1,5 +1,5 @@
 ---
-title: "docker-kurulum-hardening-debian"
+title: "Docker Kurulum Hardening Debian"
 weight: 1
 ---
 ### Debian 13 İçin Güvenli Docker ve Docker Compose Kurulum Dokümantasyonu

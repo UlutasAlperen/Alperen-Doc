@@ -1,5 +1,5 @@
 ---
-title: "aws-s3-objects"
+title: "AWS S3 Objects"
 weight: 30
 ---
 

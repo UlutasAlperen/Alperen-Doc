@@ -1,5 +1,5 @@
 ---
-title: "s3-cost-and-lifecycle-policies"
+title: "S3 Cost and Lifecycle Policies"
 weight: 20
 ---
 

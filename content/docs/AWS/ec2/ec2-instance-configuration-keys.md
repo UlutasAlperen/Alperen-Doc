@@ -1,5 +1,5 @@
 ---
-title: "ec2-instance-configuration-keys"
+title: "EC2 Instance Configuration Keys"
 weight: 10
 ---
 

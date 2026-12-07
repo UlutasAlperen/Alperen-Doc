@@ -1,5 +1,5 @@
 ---
-title: "cloudtrail"
+title: "CloudTrail"
 weight: 40
 ---
 

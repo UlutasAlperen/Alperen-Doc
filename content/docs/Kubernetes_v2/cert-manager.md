@@ -1,5 +1,5 @@
 ---
-title: "cert-manager"
+title: "Cert Manager"
 weight: 16
 ---
 # cert-manager

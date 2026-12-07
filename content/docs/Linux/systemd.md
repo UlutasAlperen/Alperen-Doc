@@ -1,5 +1,5 @@
 ---
-title: "systemd"
+title: "Systemd"
 weight: 60
 ---
 **Scope:** Debian-based and RHEL-based Linux distributions  

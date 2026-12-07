@@ -1,5 +1,5 @@
 ---
-title: "ssh-to-aws-server"
+title: "SSH to AWS Server"
 weight: 50
 ---
 

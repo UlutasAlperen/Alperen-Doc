@@ -1,5 +1,5 @@
 ---
-title: "general-knowledge"
+title: "General Knowledge"
 weight: 120
 bookCollapseSection: true
 ---

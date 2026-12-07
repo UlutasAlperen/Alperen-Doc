@@ -1,5 +1,5 @@
 ---
-title: "high-performing-architectures"
+title: "High Performing Architectures"
 weight: 30
 bookCollapseSection: true
 ---

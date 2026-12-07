@@ -1,5 +1,5 @@
 ---
-title: "other-lambda-use-cases"
+title: "Other Lambda Use Cases"
 weight: 60
 ---
 

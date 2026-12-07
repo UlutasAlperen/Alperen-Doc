@@ -1,5 +1,5 @@
 ---
-title: "cloudfront-cdn"
+title: "CloudFront CDN"
 weight: 10
 ---
 

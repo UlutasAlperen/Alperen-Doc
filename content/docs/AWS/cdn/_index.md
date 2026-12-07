@@ -1,5 +1,5 @@
 ---
-title: "cdn"
+title: "CDN"
 weight: 80
 bookCollapseSection: true
 ---

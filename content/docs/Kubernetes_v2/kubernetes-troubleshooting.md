@@ -1,5 +1,5 @@
 ---
-title: "kubernetes-troubleshooting"
+title: "Kubernetes Troubleshooting"
 weight: 6
 ---
 # Troubleshooting

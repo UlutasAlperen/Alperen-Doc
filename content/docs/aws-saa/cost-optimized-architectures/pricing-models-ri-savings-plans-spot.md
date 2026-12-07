@@ -1,5 +1,5 @@
 ---
-title: "pricing-models-ri-savings-plans-spot"
+title: "Pricing Models RI Savings Plans Spot"
 weight: 10
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "ecs-permissions"
+title: "ECS Permissions"
 weight: 60
 ---
 

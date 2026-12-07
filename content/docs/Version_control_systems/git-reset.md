@@ -1,5 +1,5 @@
 ---
-title: "git-reset"
+title: "Git Reset"
 weight: 19
 ---
 # Git Reset Soft

@@ -1,5 +1,5 @@
 ---
-title: "git-add"
+title: "Git Add"
 weight: 11
 ---
 # git add

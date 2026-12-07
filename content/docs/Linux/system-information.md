@@ -1,5 +1,5 @@
 ---
-title: "system-information"
+title: "System Information"
 weight: 35
 ---
 **Scope:** Distro-independent; applies to Debian-based and RHEL-based Linux distributions  

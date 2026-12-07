@@ -1,5 +1,5 @@
 ---
-title: "block-and-file-storage-ebs-efs-fsx"
+title: "Block and File Storage EBS EFS FSx"
 weight: 15
 ---
 

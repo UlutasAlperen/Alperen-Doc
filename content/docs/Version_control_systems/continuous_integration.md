@@ -1,5 +1,5 @@
 ---
-title: "continuous-integration"
+title: "Continuous Integration"
 weight: 4
 ---
 # Continuous Integration

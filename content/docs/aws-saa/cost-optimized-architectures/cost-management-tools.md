@@ -1,5 +1,5 @@
 ---
-title: "cost-management-tools"
+title: "Cost Management Tools"
 weight: 30
 ---
 

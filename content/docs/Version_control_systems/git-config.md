@@ -1,5 +1,5 @@
 ---
-title: "git-config"
+title: "Git Config"
 weight: 23
 ---
 We need to configure Git to contain _your_ information. Whenever code changes, Git tracks _who_ made the change. To ensure you get proper credit (or more likely, blame) for all the code you write, you need to set your name and email.

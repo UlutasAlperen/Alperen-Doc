@@ -1,5 +1,5 @@
 ---
-title: "create-iam-user-and-group"
+title: "Create IAM User and Group"
 weight: 10
 ---
 

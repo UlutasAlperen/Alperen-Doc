@@ -1,5 +1,5 @@
 ---
-title: "kubernetes-secrets"
+title: "Kubernetes Secrets"
 weight: 7
 ---
 # Secrets

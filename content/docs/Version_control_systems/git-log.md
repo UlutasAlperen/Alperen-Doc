@@ -1,5 +1,5 @@
 ---
-title: "git-log"
+title: "Git Log"
 weight: 16
 ---
 # Git Log

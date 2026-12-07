@@ -1,5 +1,5 @@
 ---
-title: "optimize-container-images-with-multi-stage-builds"
+title: "Optimize Container Images with Multi-Stage Builds"
 weight: 6
 ---
 

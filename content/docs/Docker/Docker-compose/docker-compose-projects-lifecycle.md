@@ -1,5 +1,5 @@
 ---
-title: "docker-compose-projects-lifecycle"
+title: "Docker Compose Projects Lifecycle"
 weight: 6
 ---
 # Project Lifecycle

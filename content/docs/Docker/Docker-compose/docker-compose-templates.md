@@ -1,5 +1,5 @@
 ---
-title: "docker-compose-templates"
+title: "Docker Compose Templates"
 weight: 21
 ---
 ### hazir docker compose sablonlari (copy-paste)

@@ -1,5 +1,5 @@
 ---
-title: "inline-policies-iam-user"
+title: "Inline Policies IAM User"
 weight: 40
 ---
 

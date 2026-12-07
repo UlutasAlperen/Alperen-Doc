@@ -1,5 +1,5 @@
 ---
-title: "rds-and-aurora-failover"
+title: "RDS and Aurora Failover"
 weight: 60
 ---
 

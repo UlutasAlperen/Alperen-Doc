@@ -1,5 +1,5 @@
 ---
-title: "networking"
+title: "Networking"
 weight: 10
 bookCollapseSection: true
 ---

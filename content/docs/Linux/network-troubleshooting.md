@@ -1,5 +1,5 @@
 ---
-title: "network-troubleshooting"
+title: "Network Troubleshooting"
 weight: 120
 ---
 **Scope:** Distro-independent network troubleshooting on Debian-based and RHEL-based systems  

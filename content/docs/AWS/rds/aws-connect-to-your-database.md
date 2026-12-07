@@ -1,5 +1,5 @@
 ---
-title: "aws-connect-to-your-database"
+title: "AWS Connect to Your Database"
 weight: 30
 ---
 

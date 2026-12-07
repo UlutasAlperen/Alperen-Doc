@@ -1,5 +1,5 @@
 ---
-title: "kubernetes-deployment-rollouts"
+title: "Kubernetes Deployment Rollouts"
 weight: 5
 ---
 # Rolling Updates

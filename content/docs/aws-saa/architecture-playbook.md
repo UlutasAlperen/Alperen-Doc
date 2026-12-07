@@ -1,5 +1,5 @@
 ---
-title: "architecture-playbook"
+title: "Architecture Playbook"
 weight: 90
 ---
 

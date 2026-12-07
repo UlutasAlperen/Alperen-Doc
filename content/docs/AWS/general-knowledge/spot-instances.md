@@ -1,5 +1,5 @@
 ---
-title: "spot-instances"
+title: "Spot Instances"
 weight: 20
 ---
 

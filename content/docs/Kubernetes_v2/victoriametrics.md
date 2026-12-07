@@ -1,5 +1,5 @@
 ---
-title: "victoriametrics"
+title: "VictoriaMetrics"
 weight: 19
 ---
 # VictoriaMetrics

@@ -1,5 +1,5 @@
 ---
-title: "aws-security-groups"
+title: "AWS Security Groups"
 weight: 40
 ---
 

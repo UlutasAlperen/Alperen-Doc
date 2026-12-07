@@ -1,5 +1,5 @@
 ---
-title: "ecs-task-definitions"
+title: "ECS Task Definitions"
 weight: 70
 ---
 

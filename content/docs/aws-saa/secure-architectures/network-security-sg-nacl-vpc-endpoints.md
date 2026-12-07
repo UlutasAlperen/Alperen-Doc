@@ -1,5 +1,5 @@
 ---
-title: "network-security-sg-nacl-vpc-endpoints"
+title: "Network Security SG NACL VPC Endpoints"
 weight: 60
 ---
 

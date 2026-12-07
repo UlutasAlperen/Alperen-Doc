@@ -1,5 +1,5 @@
 ---
-title: "linux-user-management"
+title: "Linux User Management"
 weight: 10
 ---
 **Scope:** Debian-based and RHEL-based Linux distributions  

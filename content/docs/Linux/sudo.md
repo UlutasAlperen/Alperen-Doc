@@ -1,5 +1,5 @@
 ---
-title: "sudo"
+title: "Sudo"
 weight: 40
 ---
 **Scope:** Debian-based and RHEL-based Linux distributions  

@@ -1,5 +1,5 @@
 ---
-title: "docker-compose-logs"
+title: "Docker Compose Logs"
 weight: 7
 ---
 # Logs

@@ -1,5 +1,5 @@
 ---
-title: "cluster-extensions"
+title: "Cluster Extensions"
 weight: 3
 ---
 # Extension Interfaces

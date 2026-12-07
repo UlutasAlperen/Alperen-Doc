@@ -1,5 +1,5 @@
 ---
-title: "data-transfer-and-hybrid-services"
+title: "Data Transfer and Hybrid Services"
 weight: 60
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "kubernetes-storage-classes"
+title: "Kubernetes Storage Classes"
 weight: 19
 ---
 # StorageClasses

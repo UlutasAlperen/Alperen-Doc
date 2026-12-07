@@ -1,5 +1,5 @@
 ---
-title: "deploy-site-to-aws-server"
+title: "Deploy Site to AWS Server"
 weight: 60
 ---
 

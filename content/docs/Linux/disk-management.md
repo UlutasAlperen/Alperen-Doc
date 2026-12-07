@@ -1,5 +1,5 @@
 ---
-title: "disk-management"
+title: "Disk Management"
 weight: 140
 ---
 **Scope:** Block devices, partitions, filesystems, mounts, fstab, and swap on Debian-based and RHEL-based distributions  

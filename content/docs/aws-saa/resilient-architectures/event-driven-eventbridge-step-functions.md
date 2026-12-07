@@ -1,5 +1,5 @@
 ---
-title: "event-driven-eventbridge-step-functions"
+title: "Event Driven EventBridge Step Functions"
 weight: 50
 ---
 

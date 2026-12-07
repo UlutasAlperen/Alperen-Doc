@@ -1,5 +1,5 @@
 ---
-title: "disaster-recovery-strategies"
+title: "Disaster Recovery Strategies"
 weight: 20
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "kubernetes-minikube"
+title: "Kubernetes Minikube"
 weight: 1
 ---
 # Minikube

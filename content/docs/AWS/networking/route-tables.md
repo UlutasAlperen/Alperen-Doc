@@ -1,5 +1,5 @@
 ---
-title: "route-tables"
+title: "Route Tables"
 weight: 50
 ---
 

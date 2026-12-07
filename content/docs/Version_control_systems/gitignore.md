@@ -1,5 +1,5 @@
 ---
-title: "gitignore"
+title: "Gitignore"
 weight: 24
 ---
 # Gitignore

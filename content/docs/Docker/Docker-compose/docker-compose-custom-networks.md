@@ -1,5 +1,5 @@
 ---
-title: "docker-compose-custom-networks"
+title: "Docker Compose Custom Networks"
 weight: 13
 ---
 ### neden default network her zaman yetmiyor?

@@ -1,5 +1,5 @@
 ---
-title: "eks-connect-s3"
+title: "EKS Connect S3"
 weight: 40
 ---
 

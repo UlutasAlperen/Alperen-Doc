@@ -1,5 +1,5 @@
 ---
-title: "manage-docker-as-non-root-user"
+title: "Manage Docker as Non-Root User"
 weight: 2
 ---
 ## [Manage Docker as a non-root user](https://docs.docker.com/engine/install/linux-postinstall/#manage-docker-as-a-non-root-user)

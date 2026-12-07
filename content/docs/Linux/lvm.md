@@ -1,5 +1,5 @@
 ---
-title: "lvm"
+title: "LVM"
 weight: 150
 ---
 **Scope:** Logical Volume Management on Debian-based and RHEL-based distributions  

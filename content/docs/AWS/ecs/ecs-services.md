@@ -1,5 +1,5 @@
 ---
-title: "ecs-services"
+title: "ECS Services"
 weight: 120
 ---
 

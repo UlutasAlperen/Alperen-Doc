@@ -1,5 +1,5 @@
 ---
-title: "networking-basics"
+title: "Networking Basics"
 weight: 90
 ---
 **Scope:** Debian-based and RHEL-based Linux distributions  

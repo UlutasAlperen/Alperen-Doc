@@ -1,5 +1,5 @@
 ---
-title: "ec2-instances"
+title: "EC2 Instances"
 weight: 20
 ---
 

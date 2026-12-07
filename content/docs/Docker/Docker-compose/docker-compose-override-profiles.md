@@ -1,5 +1,5 @@
 ---
-title: "docker-compose-override-profiles"
+title: "Docker Compose Override Profiles"
 weight: 17
 ---
 ### tek compose dosyasi buyuyunce ne yapiyoruz?

@@ -1,5 +1,5 @@
 ---
-title: "process-internals"
+title: "Process Internals"
 weight: 75
 ---
 **Scope:** Distro-independent Linux internals: programs, processes, and namespaces  

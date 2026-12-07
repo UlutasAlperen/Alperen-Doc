@@ -1,5 +1,5 @@
 ---
-title: "creating-and-using-your-own-ami"
+title: "Creating and Using Your Own AMI"
 weight: 80
 ---
 

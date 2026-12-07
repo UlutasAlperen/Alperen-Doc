@@ -1,5 +1,5 @@
 ---
-title: "aws-internal-monitoring"
+title: "AWS Internal Monitoring"
 weight: 20
 ---
 

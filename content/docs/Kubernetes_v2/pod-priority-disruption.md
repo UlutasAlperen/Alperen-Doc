@@ -1,5 +1,5 @@
 ---
-title: "pod-priority-disruption"
+title: "Pod Priority Disruption"
 weight: 11
 ---
 # DaemonSet

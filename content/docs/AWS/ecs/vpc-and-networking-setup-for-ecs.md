@@ -1,5 +1,5 @@
 ---
-title: "vpc-and-networking-setup-for-ecs"
+title: "VPC and Networking Setup for ECS"
 weight: 10
 ---
 

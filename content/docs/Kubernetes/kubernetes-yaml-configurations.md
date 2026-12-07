@@ -1,5 +1,5 @@
 ---
-title: "kubernetes-yaml-configurations"
+title: "Kubernetes YAML Configurations"
 weight: 6
 ---
 # YAML Config

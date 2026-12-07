@@ -1,5 +1,5 @@
 ---
-title: "internet-gateways-igw"
+title: "Internet Gateways IGW"
 weight: 40
 ---
 

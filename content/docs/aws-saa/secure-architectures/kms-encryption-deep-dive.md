@@ -1,5 +1,5 @@
 ---
-title: "kms-encryption-deep-dive"
+title: "KMS Encryption Deep Dive"
 weight: 30
 ---
 

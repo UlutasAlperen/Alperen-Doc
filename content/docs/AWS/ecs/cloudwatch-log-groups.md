@@ -1,5 +1,5 @@
 ---
-title: "cloudwatch-log-groups"
+title: "CloudWatch Log Groups"
 weight: 110
 ---
 

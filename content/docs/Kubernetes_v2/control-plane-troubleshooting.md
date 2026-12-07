@@ -1,5 +1,5 @@
 ---
-title: "control-plane-troubleshooting"
+title: "Control Plane Troubleshooting"
 weight: 7
 ---
 # Control Plane Components

@@ -1,5 +1,5 @@
 ---
-title: "firewall"
+title: "Firewall"
 weight: 110
 ---
 **Scope:** Debian-based and RHEL-based Linux distributions  

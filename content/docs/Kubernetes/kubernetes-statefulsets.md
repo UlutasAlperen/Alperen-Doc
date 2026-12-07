@@ -1,5 +1,5 @@
 ---
-title: "kubernetes-statefulsets"
+title: "Kubernetes StatefulSets"
 weight: 20
 ---
 # StatefulSets

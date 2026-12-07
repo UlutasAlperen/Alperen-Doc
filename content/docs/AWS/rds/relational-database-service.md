@@ -1,5 +1,5 @@
 ---
-title: "relational-database-service"
+title: "Relational Database Service"
 weight: 10
 ---
 

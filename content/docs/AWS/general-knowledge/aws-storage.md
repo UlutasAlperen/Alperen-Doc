@@ -1,5 +1,5 @@
 ---
-title: "aws-storage"
+title: "AWS Storage"
 weight: 50
 aliases:
   - /docs/aws/general-knowledge/aws-block-storage/

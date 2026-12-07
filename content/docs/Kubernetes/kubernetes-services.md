@@ -1,5 +1,5 @@
 ---
-title: "kubernetes-services"
+title: "Kubernetes Services"
 weight: 10
 ---
 # Services

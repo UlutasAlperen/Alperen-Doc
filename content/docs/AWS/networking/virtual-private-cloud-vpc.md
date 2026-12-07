@@ -1,5 +1,5 @@
 ---
-title: "virtual-private-cloud-vpc"
+title: "Virtual Private Cloud VPC"
 weight: 20
 ---
 

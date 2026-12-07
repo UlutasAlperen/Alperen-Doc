@@ -1,5 +1,5 @@
 ---
-title: "create-read-replicas-for-scalability"
+title: "Create Read Replicas for Scalability"
 weight: 60
 ---
 

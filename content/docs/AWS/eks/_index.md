@@ -1,5 +1,5 @@
 ---
-title: "eks"
+title: "EKS"
 weight: 100
 bookCollapseSection: true
 ---

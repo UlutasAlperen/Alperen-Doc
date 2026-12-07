@@ -1,5 +1,5 @@
 ---
-title: "iam-roles"
+title: "IAM Roles"
 weight: 60
 ---
 

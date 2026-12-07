@@ -1,5 +1,5 @@
 ---
-title: "governance-monitoring-organizations-config-ssm"
+title: "Governance Monitoring Organizations Config SSM"
 weight: 80
 ---
 

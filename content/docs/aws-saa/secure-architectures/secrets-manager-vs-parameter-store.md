@@ -1,5 +1,5 @@
 ---
-title: "secrets-manager-vs-parameter-store"
+title: "Secrets Manager vs Parameter Store"
 weight: 40
 ---
 

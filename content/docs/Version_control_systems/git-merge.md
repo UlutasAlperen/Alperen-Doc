@@ -1,5 +1,5 @@
 ---
-title: "git-merge"
+title: "Git Merge"
 weight: 17
 ---
 # Merge

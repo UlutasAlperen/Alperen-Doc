@@ -1,5 +1,5 @@
 ---
-title: "boot-process"
+title: "Boot Process"
 weight: 220
 ---
 **Scope:** Boot chain, systemd targets, and GRUB configuration on Debian-based and RHEL-based systems  

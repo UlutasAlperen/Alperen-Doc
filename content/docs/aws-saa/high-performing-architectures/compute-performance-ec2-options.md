@@ -1,5 +1,5 @@
 ---
-title: "compute-performance-ec2-options"
+title: "Compute Performance EC2 Options"
 weight: 50
 ---
 

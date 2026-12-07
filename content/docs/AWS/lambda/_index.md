@@ -1,5 +1,5 @@
 ---
-title: "lambda"
+title: "Lambda"
 weight: 110
 bookCollapseSection: true
 ---

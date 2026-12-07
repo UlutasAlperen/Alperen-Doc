@@ -1,5 +1,5 @@
 ---
-title: "package-management"
+title: "Package Management"
 weight: 200
 ---
 **Scope:** Debian-based and RHEL-based Linux distributions  

@@ -1,5 +1,5 @@
 ---
-title: "prometheus-stack"
+title: "Prometheus Stack"
 weight: 18
 ---
 # Monitoring with kube-prometheus-stack

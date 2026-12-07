@@ -1,5 +1,5 @@
 ---
-title: "aws-lambda"
+title: "AWS Lambda"
 weight: 10
 ---
 
